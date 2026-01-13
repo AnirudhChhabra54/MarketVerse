@@ -95,3 +95,4 @@
 [2026-01-13T13:36:47] Fix: validation error on signup form - Status: OK
 [2026-01-13T21:18:20] Fix: validation error on signup form - Status: OK
 [2026-01-13T11:55:45] Test: Add unit tests for auth service - Status: OK
+[2026-01-13T13:22:13] Style: Adjust font sizes for better readability - Status: OK
