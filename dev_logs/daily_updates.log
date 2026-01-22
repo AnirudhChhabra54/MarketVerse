@@ -149,3 +149,4 @@
 [2026-01-21T16:22:49] Style: detailed styling for dashboard sidebar - Status: OK
 [2026-01-21T22:02:14] Test: Add unit tests for auth service - Status: OK
 [2026-01-22T15:19:46] Style: Adjust font sizes for better readability - Status: OK
+[2026-01-22T10:47:17] Fix: Button alignment issues on Safari - Status: OK
