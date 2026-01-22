@@ -7,8 +7,10 @@
 ## 🎥 Project Showcase
 
 <div align="center">
-  <video src="assets/Intro_MarketVerse.mp4" width="100%" controls autoplay loop muted></video>
-  <p><em>Watch the full immersive experience in action.</em></p>
+  <a href="https://youtu.be/vlgRhiD5BeI" target="_blank">
+    <img src="https://img.youtube.com/vi/vlgRhiD5BeI/0.jpg" alt="MarketVerse Demo" width="100%" style="border-radius: 10px; box-shadow: 0 0 20px rgba(0, 255, 136, 0.5);">
+  </a>
+  <p><em>▶️ Watch the full immersive experience on YouTube</em></p>
 </div>
 
 ---
